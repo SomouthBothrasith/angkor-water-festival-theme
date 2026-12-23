@@ -2,16 +2,6 @@
 
 Seven animated Angkor themes for the Claude desktop and mobile apps, in one plugin with a picker.
 
-| Theme | Look | Mode |
-| --- | --- | --- |
-| Water Festival | Angkor Wat lit gold under a full moon, candle floats, a racing boat | Dark |
-| Dawn | The sun behind the central tower, mist, pink lotuses | Light |
-| Bayon | Smiling stone faces in the jungle | Dark |
-| Monsoon | Monks with saffron umbrellas in the rain | Dark |
-| Rubbing | A temple carving, ink by day and gold by night | Light and dark |
-| Midnight | Dim moonlit Angkor Wat, the Milky Way mirrored in still water, night lotuses | Dark, the darkest |
-| Night | The original: a flat silhouette under the stars | Dark |
-
 ## Install
 
 Run this in your normal terminal, without opening Claude first. It also sets up the Claude desktop app on the same computer:
@@ -28,16 +18,67 @@ To install from the desktop app instead, click **+** next to the prompt box, the
 
 Type `/angkor` in the message box and send it, then click a theme in the panel. It changes right away and stays for new sessions.
 
-You can also type a name:
+You can also type a name, such as `/angkor dawn`. Each theme's name is listed under [Themes](#themes). `/angkor off` goes back to Claude's normal look.
 
-- `/angkor festival`
-- `/angkor dawn`
-- `/angkor bayon`
-- `/angkor monsoon`
-- `/angkor rubbing`
-- `/angkor midnight`
-- `/angkor night`
-- `/angkor off` for Claude's normal look
+## Themes
+
+### Water Festival
+
+![Angkor Wat lit gold under a full moon, with candle floats and a long racing boat](images/water-festival.jpg)
+
+Angkor Wat lit gold under a full moon, with candle floats and a racing boat.
+
+Dark mode. Choose it with `/angkor festival`.
+
+### Dawn
+
+![Sunrise behind Angkor Wat, with mist and pink lotuses](images/dawn.jpg)
+
+The sun behind the central tower, mist, and pink lotuses on the pond.
+
+Light mode. Choose it with `/angkor dawn`.
+
+### Bayon
+
+![Two giant smiling stone faces in a green jungle](images/bayon.jpg)
+
+Smiling stone faces in the jungle, with sun shafts and candles.
+
+Dark mode. Choose it with `/angkor bayon`.
+
+### Monsoon
+
+![Monks with orange umbrellas in the rain, with Angkor Wat behind](images/monsoon.jpg)
+
+Monks with saffron umbrellas crossing the causeway in the rain.
+
+Dark mode. Choose it with `/angkor monsoon`.
+
+### Rubbing
+
+![A temple carving in dark ink on rice paper](images/rubbing-light.jpg)
+
+![The same carving in gold on black](images/rubbing-dark.jpg)
+
+A temple carving: ink on rice paper by day, gold on black by night.
+
+Light and dark mode. Choose it with `/angkor rubbing`.
+
+### Midnight
+
+![Moonlit Angkor Wat under the Milky Way, with glowing blue lotuses](images/midnight.jpg)
+
+Dim moonlit Angkor Wat, with the Milky Way mirrored in still water and blue night lotuses.
+
+Dark mode, the darkest of the seven. Choose it with `/angkor midnight`.
+
+### Night
+
+![Angkor Wat as a dark silhouette under a starry sky](images/night.jpg)
+
+The original: a flat silhouette under the stars.
+
+Dark mode. Choose it with `/angkor night`.
 
 ## Already have the Water Festival theme?
 
