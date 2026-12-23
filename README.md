@@ -8,20 +8,26 @@ A full moon, lit galleries, candle floats and a racing boat on the moat.
 
 ## Install
 
-In Claude Code in a terminal:
+### Claude desktop app
 
-```
-/plugin install angkor-water-festival-theme --marketplace SomouthBothrasith/angkor-water-festival-theme
-```
+1. Click **+** next to the prompt box, then **Plugins**, then **Add marketplace**.
+2. Enter `SomouthBothrasith/angkor-water-festival-theme`.
+3. Choose **Add plugin**, then start a new session.
 
-Answer `y` to add the marketplace, then choose the user scope.
+### Terminal
 
-From a shell:
+Run this in your normal terminal, without opening Claude first:
 
 ```
 claude plugin install angkor-water-festival-theme --marketplace SomouthBothrasith/angkor-water-festival-theme
 ```
 
-In the Claude desktop app: click **+** next to the prompt box, then **Plugins**, then **Add marketplace** and enter `SomouthBothrasith/angkor-water-festival-theme`. Then choose **Add plugin**.
+Then start a new session. If the command fails, run `claude update` and try again: it needs Claude Code 2.1.275 or later.
 
-Start a new session to see the theme.
+### Inside Claude Code in a terminal
+
+```
+/plugin install angkor-water-festival-theme --marketplace SomouthBothrasith/angkor-water-festival-theme
+```
+
+Answer `y` to add the marketplace, then choose the user scope. `/plugin` does not work in the desktop app; use the desktop steps above.
