@@ -1,0 +1,5 @@
+{
+  "name": "angkor-themes",
+  "owner": { "name": "SomouthBothrasith" },
+  "plugins": [{ "name": "angkor-water-festival-theme", "source": "./", "description": "Angkor Wat lit gold under a full moon, with candle floats and a racing boat on the moat" }]
+}
