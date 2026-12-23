@@ -1,0 +1,6 @@
+{
+  "name": "angkor-themes",
+  "version": "1.0.0",
+  "description": "Six animated Angkor themes for the Claude desktop and mobile apps. Type /angkor to choose one.",
+  "types": "./types/index.d.ts"
+}

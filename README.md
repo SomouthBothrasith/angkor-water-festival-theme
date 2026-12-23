@@ -1,59 +1,54 @@
-# Angkor Water Festival
+# Angkor themes for Claude
 
-A full moon, lit galleries, candle floats and a racing boat on the moat.
+Six animated Angkor themes for the Claude desktop and mobile apps, in one plugin with a picker.
 
-- Dark mode only. Shows in the Claude desktop and mobile apps; the terminal keeps its own look.
-- Animation stops when the system asks for reduced motion.
-- Only one theme applies at a time, so turn off any other theme plugin.
+| Theme | Look | Mode |
+| --- | --- | --- |
+| Water Festival | Angkor Wat lit gold under a full moon, candle floats, a racing boat | Dark |
+| Dawn | The sun behind the central tower, mist, pink lotuses | Light |
+| Bayon | Smiling stone faces in the jungle | Dark |
+| Monsoon | Monks with saffron umbrellas in the rain | Dark |
+| Rubbing | A temple carving, ink by day and gold by night | Light and dark |
+| Night | Angkor Wat under the Milky Way | Dark |
 
 ## Install
 
-### Claude desktop app
-
-1. Click **+** next to the prompt box, then **Plugins**, then **Add marketplace**.
-2. Enter `SomouthBothrasith/angkor-water-festival-theme`.
-3. Choose **Add plugin**, then start a new session.
-
-### Terminal
-
-Run this in your normal terminal, without opening Claude first:
+Run this in your normal terminal, without opening Claude first. It also sets up the Claude desktop app on the same computer:
 
 ```
-claude plugin install angkor-water-festival-theme --marketplace SomouthBothrasith/angkor-water-festival-theme
+claude plugin install angkor-themes --marketplace SomouthBothrasith/angkor-water-festival-theme
 ```
 
 Then start a new session. If the command fails, run `claude update` and try again: it needs Claude Code 2.1.275 or later.
 
-### Inside Claude Code in a terminal
+To install from the desktop app instead, click **+** next to the prompt box, then **Plugins**, then **Manage plugins**. Add the marketplace `SomouthBothrasith/angkor-water-festival-theme`, then add `angkor-themes`.
+
+## Choose a theme
+
+Type `/angkor` in the message box and send it, then click a theme in the panel. It changes right away and stays for new sessions.
+
+You can also type a name:
+
+- `/angkor festival`
+- `/angkor dawn`
+- `/angkor bayon`
+- `/angkor monsoon`
+- `/angkor rubbing`
+- `/angkor night`
+- `/angkor off` for Claude's normal look
+
+## Already have the Water Festival theme?
+
+It still works on its own. To move to all six, run these in a terminal, then start a new session:
 
 ```
-/plugin install angkor-water-festival-theme --marketplace SomouthBothrasith/angkor-water-festival-theme
-```
-
-Answer `y` to add the marketplace, then choose the user scope. `/plugin` does not work in the desktop app; use the desktop steps above.
-
-## Switch themes
-
-Each theme is a plugin, and only one applies at a time. To switch, turn off the theme you have on, turn on the one you want, then start a new session.
-
-### Claude desktop app
-
-1. Click **+** next to the prompt box, then **Plugins**.
-2. Turn off the current theme and turn on the other one.
-3. Start a new session. If the old theme still shows, quit the app completely and open it again.
-
-### Terminal
-
-Turn this theme off:
-
-```
+claude plugin marketplace update angkor-themes
+claude plugin install angkor-themes@angkor-themes
 claude plugin disable angkor-water-festival-theme@angkor-themes
 ```
 
-Turn it back on:
+## Good to know
 
-```
-claude plugin enable angkor-water-festival-theme@angkor-themes
-```
-
-Use the same commands for any other theme plugin. `claude plugin list` shows each one's full name and whether it is on. To go back to Claude's normal look, turn off every theme plugin.
+- Only one theme plugin should be on at a time, so turn off any others.
+- Animation stops when the system asks for reduced motion.
+- The terminal keeps its own look.
