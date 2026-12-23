@@ -1,6 +1,6 @@
 import { expect, test } from 'claude-code/testing'
 
-const IDS = ['festival', 'dawn', 'bayon', 'monsoon', 'rubbing', 'night']
+const IDS = ['festival', 'dawn', 'bayon', 'monsoon', 'rubbing', 'midnight', 'night']
 const PANE = {
   plugin: 'angkor-themes',
   component: 'Pane',
@@ -73,7 +73,7 @@ test('the command takes a name', async ($, on) => {
   const seen = engine(on)
   await $.session.start(start)
 
-  for (const [words, id] of [['dawn', 'dawn'], ['Water Festival', 'festival'], ['Angkor Night', 'night']] as const) {
+  for (const [words, id] of [['dawn', 'dawn'], ['Water Festival', 'festival'], ['Angkor Night', 'night'], ['mid night', 'midnight']] as const) {
     await $.command.run({ command: 'angkor', args: words } as never)
     expect(seen.scenes.at(-1)).toBe(id)
   }

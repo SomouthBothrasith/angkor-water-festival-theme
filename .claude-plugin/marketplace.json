@@ -3,7 +3,7 @@
   "description": "Animated Angkor themes for the Claude desktop and mobile apps",
   "owner": { "name": "SomouthBothrasith" },
   "plugins": [
-    { "name": "angkor-themes", "source": "./angkor-themes", "description": "All six Angkor themes in one plugin. Type /angkor to choose one." },
+    { "name": "angkor-themes", "source": "./angkor-themes", "description": "All seven Angkor themes in one plugin. Type /angkor to choose one." },
     { "name": "angkor-water-festival-theme", "source": "./", "description": "Water Festival on its own: Angkor Wat lit gold under a full moon" }
   ]
 }

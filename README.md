@@ -1,6 +1,6 @@
 # Angkor themes for Claude
 
-Six animated Angkor themes for the Claude desktop and mobile apps, in one plugin with a picker.
+Seven animated Angkor themes for the Claude desktop and mobile apps, in one plugin with a picker.
 
 | Theme | Look | Mode |
 | --- | --- | --- |
@@ -9,7 +9,8 @@ Six animated Angkor themes for the Claude desktop and mobile apps, in one plugin
 | Bayon | Smiling stone faces in the jungle | Dark |
 | Monsoon | Monks with saffron umbrellas in the rain | Dark |
 | Rubbing | A temple carving, ink by day and gold by night | Light and dark |
-| Night | Angkor Wat under the Milky Way | Dark |
+| Midnight | Dim moonlit Angkor Wat, the Milky Way mirrored in still water, night lotuses | Dark, the darkest |
+| Night | The original: a flat silhouette under the stars | Dark |
 
 ## Install
 
@@ -34,17 +35,27 @@ You can also type a name:
 - `/angkor bayon`
 - `/angkor monsoon`
 - `/angkor rubbing`
+- `/angkor midnight`
 - `/angkor night`
 - `/angkor off` for Claude's normal look
 
 ## Already have the Water Festival theme?
 
-It still works on its own. To move to all six, run these in a terminal, then start a new session:
+It still works on its own. To move to all seven, run these in a terminal, then start a new session:
 
 ```
 claude plugin marketplace update angkor-themes
 claude plugin install angkor-themes@angkor-themes
 claude plugin disable angkor-water-festival-theme@angkor-themes
+```
+
+## Get new themes
+
+When a theme is added here, run this in a terminal, then start a new session:
+
+```
+claude plugin marketplace update angkor-themes
+claude plugin update angkor-themes@angkor-themes
 ```
 
 ## Good to know
